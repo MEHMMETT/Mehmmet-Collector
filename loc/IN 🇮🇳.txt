@@ -1,1 +1,2 @@
-vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?encryption=none&host=13.140.56.100&path=%2Fvless&security=none&type=ws#Dr-Anv%20%F0%9F%87%AE%F0%9F%87%B3%201
+vless://03fcc618-b93d-6796-6aed-8a38c975d581@185.67.126.88:443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=kuruish.org#Dr-Anv%20%F0%9F%87%AE%F0%9F%87%B3%201
+vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?encryption=none&host=13.140.56.100&path=%2Fvless&security=none&type=ws#Dr-Anv%20%F0%9F%87%AE%F0%9F%87%B3%202

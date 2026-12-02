@@ -1,0 +1,1 @@
+vless://8e898e7b-158d-4505-a490-8e7ee8a81767@www.iran-technology.com:443?path=%2FZxCvBnM%212345qWeRtYui1EN&security=tls&encryption=none&insecure=0&host=www.iran-technology.com&fp=random&type=ws&allowInsecure=0&sni=www.iran-technology.com#Dr-Anv%20%F0%9F%87%AE%F0%9F%87%B7%201
