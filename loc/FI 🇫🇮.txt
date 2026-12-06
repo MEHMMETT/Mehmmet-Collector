@@ -1,5 +1,5 @@
 ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0%3D@213.176.92.148:40647#Dr-Anv%20%F0%9F%87%AB%F0%9F%87%AE%201
 vless://ba52cc43-700d-4040-9444-29214c98e6e0@213.176.92.168:14430?encryption=none&host=213.176.92.168&path=%2Fvless&security=none&type=ws#Dr-Anv%20%F0%9F%87%AB%F0%9F%87%AE%202
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?encryption=none&fp=edge&security=tls&sni=hy.cksurge.ir&type=tcp#Dr-Anv%20%F0%9F%87%AB%F0%9F%87%AE%203
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&headerType=none&fp=edge&type=tcp&allowInsecure=0&sni=hy.cksurge.ir#Dr-Anv%20%F0%9F%87%AB%F0%9F%87%AE%204
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&headerType=none&fp=edge&type=tcp&allowInsecure=0&sni=hy.cksurge.ir#Dr-Anv%20%F0%9F%87%AB%F0%9F%87%AE%203
+vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@static.237.152.62.46.clients.your-server.de:8009?encryption=none&fp=edge&security=tls&sni=hy.cksurge.ir&type=tcp#Dr-Anv%20%F0%9F%87%AB%F0%9F%87%AE%204
 hysteria2://8bc569d4-ecad-4e0a-adda-4aabf731e1b0@138.124.241.81:443/?sni=media.embrofree.org#Dr-Anv%20%F0%9F%87%AB%F0%9F%87%AE%205
