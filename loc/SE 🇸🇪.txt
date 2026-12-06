@@ -3,5 +3,7 @@ vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?encryption=none
 vless://e7fcb8cf-318b-0002-bf77-890dda2ca769@94.185.83.38:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&security=reality&sid=1c3e8241a8743df9&sni=key-master-saver.com&type=tcp#Dr-Anv%20%F0%9F%87%B8%F0%9F%87%AA%203
 vless://ecc0e60a-f2cc-4266-8353-b228df89730a@150.241.87.52:443?security=reality&encryption=none&pbk=GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=pl.galacticworld.online#Dr-Anv%20%F0%9F%87%B8%F0%9F%87%AA%204
 vmess://eyJhZGQiOiI2Mi45My4xNjYuMTg0IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiRHItQW52IFx1ZDgzY1x1ZGRmOFx1ZDgzY1x1ZGRlYSA1Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?sni=promo.betust.net#Dr-Anv%20%F0%9F%87%B8%F0%9F%87%AA%206
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443/#Dr-Anv%20%F0%9F%87%B8%F0%9F%87%AA%207
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443/?insecure=1&sni=se-reserv.alderfield.apruxdomain.xyz#Dr-Anv%20%F0%9F%87%B8%F0%9F%87%AA%206
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se.alderfield.apruxdomain.xyz:443/?insecure=1&sni=se.alderfield.apruxdomain.xyz#Dr-Anv%20%F0%9F%87%B8%F0%9F%87%AA%207
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?sni=promo.betust.net#Dr-Anv%20%F0%9F%87%B8%F0%9F%87%AA%208
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443/#Dr-Anv%20%F0%9F%87%B8%F0%9F%87%AA%209
