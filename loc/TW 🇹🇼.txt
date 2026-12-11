@@ -1,1 +1,0 @@
-vless://ccfeb51c-4d82-498c-a35a-d5681e2e17ef@212.115.55.88:8443?mode=gun&security=tls&encryption=none&insecure=0&type=grpc&serviceName=vless-grpc-reality&allowInsecure=0&sni=lesnoy-cherdak.duckdns.org#Dr-Anv%20%F0%9F%87%B9%F0%9F%87%BC%201
