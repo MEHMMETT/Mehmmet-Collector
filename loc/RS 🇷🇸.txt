@@ -1,3 +1,0 @@
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.36:443?alpn=h2&encryption=none&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=static-7wpa.sagereef.org&type=grpc#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%B8%201
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@150.40.126.40:443?alpn=h2%2Chttp%2F1.1&encryption=none&fp=firefox&host=res-g4wj.sagereef.org&mode=auto&path=%2Fapi%2Fv1%2Fmedia%2Fupload%2F&security=tls&sni=res-g4wj.sagereef.org&type=xhttp#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%B8%202
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@static-7wpa.sagereef.org:443?sni=static-7wpa.sagereef.org&type=grpc&serviceName=mobile.api.Event&fp=firefox&security=tls#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%B8%203

@@ -1,7 +1,2 @@
-vless://0a6d793d-c0a7-4085-ab1e-7a8273c6516e@196.240.4.23:443?alpn=h2&encryption=none&fp=chrome&mode=auto&path=%2F&security=tls&sni=0a6d793d.ferrin.uk&type=xhttp#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%201
-vless://13982bad-0fae-4878-aafc-b185c8422abc@196.240.6.121:443?alpn=h2&encryption=none&fp=firefox&mode=auto&security=tls&sni=13982bad.ferrin.uk&type=xhttp#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%202
-vless://20be5387-ac14-45ea-a9d5-9ceb89eb64da@196.240.6.121:443?alpn=h2&encryption=none&fp=firefox&mode=auto&security=tls&sni=20be5387.ferrin.uk&type=xhttp#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%203
-vless://3b6238aa-cd74-4798-8166-c57795a80c12@196.240.6.121:443?mode=auto&path=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=3b6238aa.ferrin.uk#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%204
-vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&fp=firefox&host=ru-nltw1.wemakecode.ru&mode=auto&path=%2Fapi%2Fv2%2Fnl-xhttp%2F&security=tls&sni=ru-nltw1.wemakecode.ru&type=xhttp#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%205
-vless://9900b5a6-b584-433b-80f9-6fb63cf28a1d@194.113.106.211:20115?mode=gun&security=tls&encryption=none&insecure=0&fp=firefox&type=grpc&serviceName=vosk-grpc&allowInsecure=0&sni=multilocation.voskvpn.ru#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%206
-hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@hy2.u-xo.ru:25443/?sni=hy2.u-xo.ru#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%207
+vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&fp=firefox&host=ru-nltw1.wemakecode.ru&mode=auto&path=%2Fapi%2Fv2%2Fnl-xhttp%2F&security=tls&sni=ru-nltw1.wemakecode.ru&type=xhttp#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%201
+hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@hy2.u-xo.ru:25443/?sni=hy2.u-xo.ru#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%202
