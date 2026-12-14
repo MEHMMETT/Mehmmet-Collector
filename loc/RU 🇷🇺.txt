@@ -1,3 +1,1 @@
-vless://7f7246a7-10f6-443e-8d2b-91a84403d257@journal14.pocketfern.top:443?path=%2Fapi%2Feditions%2Fj14-de&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=journal14.pocketfern.top&fp=firefox&type=ws&allowInsecure=0&sni=journal14.pocketfern.top#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%201
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?path=%2Flv&security=tls&alpn=h2&encryption=none&fp=firefox&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%202
-vless://e9756df6-c789-416d-b264-6d94035b9e17@196.240.5.28:443?encryption=none&fp=firefox&mode=auto&security=tls&sni=e9756df6.ferrin.uk&type=xhttp#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%203
+vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?alpn=h2&encryption=none&fp=chrome&mode=auto&path=%2Flv&security=tls&sni=96c7d0b7.ferrin.uk&type=xhttp#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%201
