@@ -1,1 +1,0 @@
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@196.240.5.25:443?mode=auto&path=%2Flv&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%201
