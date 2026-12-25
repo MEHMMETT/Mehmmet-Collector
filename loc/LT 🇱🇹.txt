@@ -1,1 +1,1 @@
-vless://72bbc413-5e5a-4ccc-900e-6be220b0de03@app.streamru19.net:443?sni=app.streamru19.net&flow=xtls-rprx-vision&fp=firefox&security=tls#Dr-Anv%20%F0%9F%87%B1%F0%9F%87%B9%201
+vmess://eyJ2IjoiMiIsInBzIjoiRHItQW52IFx1ZDgzY1x1ZGRmMVx1ZDgzY1x1ZGRmOSAxIiwiYWRkIjoiODcuODYuMjA4LjYiLCJwb3J0IjoxMTM3MSwiYWlkIjowLCJzY3kiOiJhdXRvIiwibmV0IjoidGNwIiwidHlwZSI6Im5vbmUiLCJ0bHMiOiJ0bHMiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsInNraXAtY2VydC12ZXJpZnkiOnRydWUsInNuaSI6InhtZmhscHkuY29tIn0
