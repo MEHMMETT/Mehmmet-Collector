@@ -1,4 +1,4 @@
 vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=%2Fsession-ws&security=tls&alpn=http%2F1.1&encryption=none&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%201
 vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:2200?encryption=none&host=rzd.ru&path=%2Fv1&security=none&type=ws#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%202
-vless://Fluffy_VPN-31IiMnqX@138.16.185.27:443?security=reality&encryption=none&pbk=879p0H6n4rszvZ0O_TAJ-I5qH24a2Wkm03wYIF_jqiI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ya.ru#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%203
+vless://3617be38-4e8f-4f46-bbc1-4e262c562653@196.240.5.36:443?mode=stream-one&path=%2Ffi&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=3617be38.ferrin.uk#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%203
 vless://f2d2907c-1d74-43eb-8fd2-fc55dfd92427@194.26.229.207:2200?encryption=none&path=%2Fv1&security=none&type=ws#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%204
