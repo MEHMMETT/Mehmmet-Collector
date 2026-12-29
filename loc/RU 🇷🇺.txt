@@ -1,7 +1,7 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZeGNMS0tKUVh4UVlvamFG@185.184.128.1:22#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%201
 vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=%2Fsession-ws&security=tls&alpn=http%2F1.1&encryption=none&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%202
-vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:2200?encryption=none&host=rzd.ru&path=%2Fv1&security=none&type=ws#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%203
-vless://3617be38-4e8f-4f46-bbc1-4e262c562653@196.240.5.36:443?mode=stream-one&path=%2Ffi&security=tls&alpn=h2&encryption=none&insecure=0&fp=firefox&type=xhttp&allowInsecure=0&sni=3617be38.ferrin.uk#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%204
+vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:4100?encryption=none&host=live.ok.ru&path=%2Fv1&security=none&type=ws#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%203
+vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:2200?encryption=none&host=rzd.ru&path=%2Fv1&security=none&type=ws#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%204
 vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.7.8:443?mode=stream-one&path=%2Ffi&security=tls&alpn=h2&encryption=none&insecure=0&host=bc28780a.ferrin.uk&fp=firefox&type=xhttp&allowInsecure=0&sni=bc28780a.ferrin.uk#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%205
 vless://f2d2907c-1d74-43eb-8fd2-fc55dfd92427@194.26.229.207:2200?encryption=none&path=%2Fv1&security=none&type=ws#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%206
 vmess://eyJ2IjoiMiIsInBzIjoiRHItQW52IFx1ZDgzY1x1ZGRmN1x1ZDgzY1x1ZGRmYSA3IiwiYWRkIjoiMTM2LjE3Ni4xMjQuOCIsInBvcnQiOjEyNzAsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
