@@ -1,5 +1,6 @@
 vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=%2Fsession-ws&security=tls&alpn=http%2F1.1&encryption=none&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%201
 vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:2200?encryption=none&host=rzd.ru&path=%2Fv1&security=none&type=ws#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%202
 vless://026ecbd6-2838-40f6-b530-d2c303c4f629@194.26.229.207:4100?encryption=none&host=live.ok.ru&path=%2Fv1&security=none&type=ws#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%203
-vless://f2d2907c-1d74-43eb-8fd2-fc55dfd92427@194.26.229.207:2200?encryption=none&path=%2Fv1&security=none&type=ws#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%204
-vmess://eyJ2IjoiMiIsInBzIjoiRHItQW52IFx1ZDgzY1x1ZGRmN1x1ZDgzY1x1ZGRmYSA1IiwiYWRkIjoiMTM2LjE3Ni4xMjQuOCIsInBvcnQiOjEyNzAsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
+vless://69d4ab17-6127-4dd2-a5da-b583f29c1993@201.24.113.15:7443?encryption=none&host=rockdash113.argonaft2.online&path=%2Fapi&security=tls&sni=rockdash113.argonaft2.online&type=ws#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%204
+vless://f2d2907c-1d74-43eb-8fd2-fc55dfd92427@194.26.229.207:2200?encryption=none&path=%2Fv1&security=none&type=ws#Dr-Anv%20%F0%9F%87%B7%F0%9F%87%BA%205
+vmess://eyJ2IjoiMiIsInBzIjoiRHItQW52IFx1ZDgzY1x1ZGRmN1x1ZDgzY1x1ZGRmYSA2IiwiYWRkIjoiMTM2LjE3Ni4xMjQuOCIsInBvcnQiOjEyNzAsImFpZCI6MCwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwidGxzIjoidGxzIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJzbmkiOiJ4bWZobHB5LmNvbSIsInNraXAtY2VydC12ZXJpZnkiOnRydWV9
